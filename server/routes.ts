@@ -6,6 +6,7 @@ import { api } from "@shared/routes";
 import { z } from "zod";
 import OpenAI from "openai";
 import { setupAuth, isAuthenticated, registerAuthRoutes } from "./replit_integrations/auth";
+import { registerAudioRoutes } from "./replit_integrations/audio";
 
 // Initialize OpenAI
 const openai = new OpenAI({
